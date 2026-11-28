@@ -1,0 +1,277 @@
+      PROGRAM UMDRV
+C
+C     FIXED-INPUT UNIT DRIVER FOR USRMSG
+C     PRINTS ONLY DETERMINISTIC FIXED-FORMAT TEXT
+C
+C     THE EXTERNAL DEPENDENCIES OF USRMSG ARE REPLACED BY DETERMINISTIC
+C     STUBS SO THAT THE GOLDEN CONTAINS NO PAGE HEADERS, DATES OR TIMING:
+C       PAGE2  - NO-OP (PAGING IS A SEPARATE MODULE, NOT PART OF THIS PORT)
+C       MESAGE - PRINTS A FIXED LINE INSTEAD OF TERMINATING THE RUN
+C       SSWTCH - ALWAYS REPORTS DIAG 1 OFF, SO ERRTRC IS NEVER REACHED
+C       ERRTRC - PRINTS A FIXED LINE IF IT EVER IS REACHED
+C
+C     SEVERAL FORMATS EDIT P1/P2 WITH AN A4 DESCRIPTOR (A FORTRAN TYPE
+C     MISMATCH IN THE ORIGINAL). THOSE CASES ARE DRIVEN WITH 4-CHARACTER
+C     HOLLERITH OPERANDS SO THE GOLDEN STAYS PRINTABLE ASCII.
+C
+      INTEGER         L,P1,P2,I,SYSBUF,OUTTAP
+      CHARACTER       UFM*23,UWM*25,UIM*29,SFM*25,SWM*27
+      COMMON /XMSSG / UFM,UWM,UIM,SFM,SWM
+      COMMON /SYSTEM/ SYSBUF,OUTTAP
+      COMMON /MACHIN/ MACH
+      COMMON /MSGX  / N,M,MSG(4,300)
+C
+      DATA    UFM   / '0*** USER FATAL MESSAGE'        /
+      DATA    UWM   / '0*** USER WARNING MESSAGE'      /
+      DATA    UIM   / '0*** USER INFORMATION MESSAGE'  /
+      DATA    SFM   / '0*** SYSTEM FATAL MESSAGE'      /
+      DATA    SWM   / '0*** SYSTEM WARNING MESSAGE'    /
+C
+      SYSBUF = 0
+      OUTTAP = 6
+      MACH   = 5
+      N      = 0
+      M      = 300
+C
+C     CASE 1: EVERY MESSAGE NUMBER 1 THROUGH 234 WITH FIXED OPERANDS,
+C             EXCEPT THE ONES WHOSE FORMAT EDITS P1/P2 AS A4 (CASE 2)
+C
+      P1 = 12345
+      P2 = 123456789
+      DO 100 L = 1,234
+         IF (L.EQ.11 .OR. L.EQ.70 .OR. L.EQ.75 .OR. L.EQ.85) GO TO 100
+         IF (L.EQ.102 .OR. L.EQ.137 .OR. L.EQ.199) GO TO 100
+         IF (L.EQ.218 .OR. L.EQ.220 .OR. L.EQ.221) GO TO 100
+         IF (L.EQ.222) GO TO 100
+         N = N + 1
+         MSG(1,N) = -L
+         MSG(2,N) = L
+         MSG(3,N) = P1
+         MSG(4,N) = P2
+         CALL USRMSG (N)
+  100 CONTINUE
+C
+C     CASE 2: THE A4-ON-INTEGER MESSAGES, DRIVEN WITH HOLLERITH OPERANDS
+C
+      N = N + 1
+      MSG(1,N) = -11
+      MSG(2,N) = 11
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 4HEFGH
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -70
+      MSG(2,N) = 70
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 4HEFGH
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -75
+      MSG(2,N) = 75
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 4HEFGH
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -85
+      MSG(2,N) = 85
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 123456789
+      CALL USRMSG (N)
+C
+C     MESSAGE 102 HAS THREE OPERANDS BUT FORMAT 2020 HAS ONLY TWO DATA
+C     DESCRIPTORS, SO THE ORIGINAL CODE REVERTS THE FORMAT AND EMITS A
+C     SECOND RECORD. P1 IS HOLLERITH SO THAT RECORD STAYS PRINTABLE.
+C
+      N = N + 1
+      MSG(1,N) = -102
+      MSG(2,N) = 102
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 123456789
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -137
+      MSG(2,N) = 137
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 123456789
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -199
+      MSG(2,N) = 199
+      MSG(3,N) = 4HEFGH
+      MSG(4,N) = 4HABCD
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -220
+      MSG(2,N) = 220
+      MSG(3,N) = 4HEFGH
+      MSG(4,N) = 4HABCD
+      CALL USRMSG (N)
+C
+      N = N + 1
+      MSG(1,N) = -222
+      MSG(2,N) = 222
+      MSG(3,N) = 4HABCD
+      MSG(4,N) = 4HEFGH
+      CALL USRMSG (N)
+C
+C     CASE 3: MESSAGE 15 REPEATED TO WALK THE I2015 COUNTER THROUGH
+C             THE 1150/1151/1153/1152 BRANCHES
+C
+      DO 200 I = 1,32
+         N = N + 1
+         MSG(1,N) = -15
+         MSG(2,N) = 15
+         MSG(3,N) = 1000+I
+         MSG(4,N) = 0
+         CALL USRMSG (N)
+  200 CONTINUE
+C
+C     CASE 4: MESSAGE 15 WITH A NON-ZERO P2 (EXTERNAL GRID POINT)
+C
+      N = N + 1
+      MSG(1,N) = -15
+      MSG(2,N) = 15
+      MSG(3,N) = 2000
+      MSG(4,N) = 777
+      CALL USRMSG (N)
+C
+C     CASE 5: MESSAGE 67, NONLINEAR LOAD TYPE AND SET ID
+C
+      N = N + 1
+      MSG(1,N) = -67
+      MSG(2,N) = 67
+      MSG(3,N) = 42
+      MSG(4,N) = 200000000+42
+      CALL USRMSG (N)
+C
+C     CASE 6: MESSAGE 71, ALL THREE UNDEFINED SET TYPES
+C
+      DO 300 I = 1,3
+         N = N + 1
+         MSG(1,N) = -71
+         MSG(2,N) = 71
+         MSG(3,N) = 500+I
+         MSG(4,N) = I*100000000+11
+         CALL USRMSG (N)
+  300 CONTINUE
+C
+C     CASE 7: MESSAGE 101, BOTH THE 2010 AND THE 2011 BRANCH
+C
+      N = N + 1
+      MSG(1,N) = -101
+      MSG(2,N) = 101
+      MSG(3,N) = 7
+      MSG(4,N) = 123456789
+      CALL USRMSG (N)
+      N = N + 1
+      MSG(1,N) = -101
+      MSG(2,N) = 101
+      MSG(3,N) = 8
+      MSG(4,N) = 123456780
+      CALL USRMSG (N)
+C
+C     CASE 8: MESSAGE 151, ALL FOUR RIGID ELEMENT TYPES
+C
+      DO 400 I = 1,4
+         N = N + 1
+         MSG(1,N) = -151
+         MSG(2,N) = 151
+         MSG(3,N) = 600+I
+         MSG(4,N) = I*100000000+5
+         CALL USRMSG (N)
+  400 CONTINUE
+C
+C     CASE 9: MESSAGES 214, 216, 218 AND 221 WITH SMALL P2
+C
+      N = N + 1
+      MSG(1,N) = -214
+      MSG(2,N) = 214
+      MSG(3,N) = 900
+      MSG(4,N) = 3
+      CALL USRMSG (N)
+      N = N + 1
+      MSG(1,N) = -216
+      MSG(2,N) = 216
+      MSG(3,N) = 901
+      MSG(4,N) = 4
+      CALL USRMSG (N)
+      N = N + 1
+      MSG(1,N) = -218
+      MSG(2,N) = 218
+      MSG(3,N) = 902
+      MSG(4,N) = 4HABCD
+      CALL USRMSG (N)
+      N = N + 1
+      MSG(1,N) = -221
+      MSG(2,N) = 221
+      MSG(3,N) = 903
+      MSG(4,N) = 4HABCD
+      CALL USRMSG (N)
+C
+C     CASE 10: MESSAGES 223 THROUGH 234 (TRIA3 AND QUAD4 VARIANTS)
+C
+      DO 500 L = 223,234
+         N = N + 1
+         MSG(1,N) = -L
+         MSG(2,N) = L
+         MSG(3,N) = 99
+         MSG(4,N) = 123456789
+         CALL USRMSG (N)
+  500 CONTINUE
+C
+C     CASE 11: ILLEGAL MESSAGE NUMBERS TAKE THE 9000 PATH
+C
+      N = N + 1
+      MSG(1,N) = 0
+      MSG(2,N) = 0
+      MSG(3,N) = 1
+      MSG(4,N) = 2
+      CALL USRMSG (N)
+      N = N + 1
+      MSG(1,N) = 0
+      MSG(2,N) = 235
+      MSG(3,N) = 1
+      MSG(4,N) = 2
+      CALL USRMSG (N)
+      N = N + 1
+      MSG(1,N) = 0
+      MSG(2,N) = -3
+      MSG(3,N) = 1
+      MSG(4,N) = 2
+      CALL USRMSG (N)
+C
+      STOP
+      END
+C
+C     DETERMINISTIC STUBS FOR THE EXTERNAL DEPENDENCIES OF USRMSG
+C
+      SUBROUTINE PAGE2 (LINES)
+      INTEGER LINES
+      RETURN
+      END
+C
+      SUBROUTINE MESAGE (NO,PARM,NAME)
+      INTEGER NO,PARM,NAME(2)
+      WRITE (6,900) NO,PARM,NAME
+  900 FORMAT ('MESAGE NO=',I5,' PARM=',I20,' NAME=',2A4)
+      RETURN
+      END
+C
+      SUBROUTINE SSWTCH (I,J)
+      INTEGER I,J
+      J = 0
+      RETURN
+      END
+C
+      SUBROUTINE ERRTRC (NAME,L)
+      INTEGER NAME(2),L
+      WRITE (6,910) NAME,L
+  910 FORMAT ('ERRTRC NAME=',2A4,' L=',I9)
+      RETURN
+      END
