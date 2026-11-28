@@ -1,0 +1,11 @@
+CASE 1 UNIT= 51 ISTATUS=     0 NTRACE=0 0      0 0      0
+
+
+ FATAL ERROR IN DSOCFF, UNABLE TO OPEN UNIT=  52 STATUS=   2
+ FILE NAME=/nonexistent-dir-gag50/dsocff.dat                                       
+CASE 2 UNIT= 52 ISTATUS=     2 NTRACE=2 1    101 2    -61
+
+
+ FATAL ERROR IN DSOCFF, UNABLE TO OPEN UNIT=  53 STATUS=5002
+ FILE NAME=dsocff_drv.dat                                                          
+CASE 3 UNIT= 53 ISTATUS=  5002 NTRACE=2 1    101 2    -61
