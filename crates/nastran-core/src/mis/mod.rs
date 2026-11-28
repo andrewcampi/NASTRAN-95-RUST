@@ -56,3 +56,4 @@ pub mod rewind;
 pub mod gopen;
 pub mod skprec;
 pub mod usrmsg;
+pub mod sorti;
