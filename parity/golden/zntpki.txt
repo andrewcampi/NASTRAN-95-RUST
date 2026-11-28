@@ -1,0 +1,16 @@
+CASE 1 A1=   77 A2=   88 I=    5 IEOL=    0 IENDRC=    0 IRETRN=    0
+BLK      6     3     6
+DUP   -999  -999  -999  -999
+END   -999  -999
+CASE 2 A1=   55 A2=   66 I=    5 IEOL=    0 IENDRC=    0 IRETRN=    0
+BLK      6     3     6
+DUP      2     3    77    55
+END   -999  -999
+CASE 3 A1=   77 A2=   88 I=    5 IEOL=    0 IENDRC=    0 IRETRN=    0
+BLK      6     0     6
+DUP   -999  -999  -999  -999
+END      6     3
+CASE 4 A1=   77 A2=   88 I=    5 IEOL=    1 IENDRC=    1 IRETRN=    1
+BLK      6     0     6
+DUP   -999  -999  -999  -999
+END      6     3

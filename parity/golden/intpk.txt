@@ -1,0 +1,4 @@
+CASE 1 B1=   11 TYP=    3 RET=    0 IEOL=   -5 IENDRC=   -6 ALT=    0
+CASE 2 B1=   22 TYP=    3 RET=    0 IEOL=    0 IENDRC=    0 ALT=    0
+CASE 3 B1=   11 TYP=    3 RET=    1 IEOL=   -5 IENDRC=   -6 ALT=    1
+CASE 4 B1=   22 TYP=    3 RET=    1 IEOL=    0 IENDRC=    0 ALT=    1
