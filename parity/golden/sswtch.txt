@@ -1,0 +1,13 @@
+STEP  1 L=-7 SWITCH=           0           0           0
+STEP  2 L= 1 SWITCH=           1           0           0
+STEP  3 L= 0 SWITCH=           0           0           0
+STEP  4 L= 1 SWITCH=  1073741824           0           0
+STEP  5 L= 1 SWITCH=  1073741824           1           0
+STEP  6 L= 1 SWITCH=  1073741824 -2147483648           0
+STEP  7 L=-7 SWITCH=  1073741824           0           0
+STEP  8 L= 0 SWITCH=           1           0           0
+STEP  9 L=-7 SWITCH=           1           0           0
+STEP 10 L=-7 SWITCH=          55    16777216          55
+STEP 11 L=-7 SWITCH=           0    33554432          66
+STEP 12 L=-7 SWITCH=          77   268435456          77
+STEP 13 L=-7 SWITCH=          88    16777216          88
