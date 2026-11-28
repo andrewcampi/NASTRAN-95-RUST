@@ -80,6 +80,8 @@ pub struct DsiofState {
     pub name: i32,
     /// `COMMON /DSIO/ LASNAM` — the last assigned dataset name.
     pub lasnam: i32,
+    /// `COMMON /DSIO/ IPRVOP` — the previous-operation code.
+    pub iprvop: i32,
 }
 
 impl DsiofState {
@@ -95,6 +97,7 @@ impl DsiofState {
             ifilex: 0,
             name: 0,
             lasnam: 0,
+            iprvop: 0,
         }
     }
 
