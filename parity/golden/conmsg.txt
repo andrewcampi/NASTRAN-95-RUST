@@ -1,0 +1,58 @@
+--- CASE 1 BEGIN ---
+1*****************************************************************************
+ *                                                                           *
+ *       DATE 95/ 7/ 4                   LOG OF 95 IBM NOS NASTRAN JOB       *
+ *                                                                           *
+ *****************************************************************************
+
+   WALL          TOTAL       INCREMENTAL      MODULE              MODULE/
+   CLOCK          CPU            CPU            CPU             SUBROUTINE
+   TIME         SECONDS        SECONDS        SECONDS             STATUS
+
+ ------------------------------------------------------------------------------
+
+  1:02:05        25.500         15.500                    STEP   1 00 LO  AD 1
+--- CASE 1 END LOGLIN=   1 CPUTIM=    25.500
+--- CASE 2 BEGIN ---
+  1:02:05        25.500         15.500                    STEP   1 00 LO  AD 1
+--- CASE 2 END LOGLIN=   6 CPUTIM=    25.500
+--- CASE 3 BEGIN ---
+1*****************************************************************************
+ *                                                                           *
+ *       DATE 95/ 7/ 4                   LOG OF 95 IBM NOS NASTRAN JOB       *
+ *                                                                           *
+ *****************************************************************************
+
+   WALL          TOTAL       INCREMENTAL      MODULE              MODULE/
+   CLOCK          CPU            CPU            CPU             SUBROUTINE
+   TIME         SECONDS        SECONDS        SECONDS             STATUS
+
+ ------------------------------------------------------------------------------
+
+--- CASE 3 END LOGLIN=   0 CPUTIM=    10.000
+--- CASE 4 BEGIN ---
+  1:02:05        25.500         15.500                    STEP   1 00 LO  AD 1
+--- CASE 4 END LOGLIN=   6 CPUTIM=    25.500
+--- CASE 5 BEGIN ---
+  1:02:05        25.500         15.500          0.000     STEP   1 00 LO  AD 1
+--- CASE 5 END LOGLIN=   6 CPUTIM=    25.500
+--- CASE 6 BEGIN ---
+  1:02:05        25.500         15.500                    STEP   1 00 LO  AD 1 2 00 LOAD 2 3 00 LOAD 3 4 00 LOAD 4 5 00 LO
+--- CASE 6 END LOGLIN=   6 CPUTIM=    25.500
+--- CASE 7 BEGIN ---
+  1:02:05        25.500         15.500                    STEP   1 00 LO  AD 1
+--- CASE 7 END LOGLIN=  51 CPUTIM=    25.500
+--- CASE 8 BEGIN ---
+1*****************************************************************************
+ *                                                                           *
+ *       DATE 95/ 7/ 4                   LOG OF 95 IBM NOS NASTRAN JOB       *
+ *                                                                           *
+ *****************************************************************************
+
+   WALL          TOTAL       INCREMENTAL      MODULE              MODULE/
+   CLOCK          CPU            CPU            CPU             SUBROUTINE
+   TIME         SECONDS        SECONDS        SECONDS             STATUS
+
+ ------------------------------------------------------------------------------
+
+--- CASE 8 END LOGLIN=   0 CPUTIM=    10.000

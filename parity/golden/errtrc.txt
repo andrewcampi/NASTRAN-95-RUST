@@ -1,0 +1,12 @@
+  ERRTRC CALLED
+  NAME=ALPHA       
+  IVAL=           7
+  ERRTRC CALLED
+  NAME=BETA
+  IVAL=          -3
+  ERRTRC CALLED
+  NAME=Z
+  IVAL=           0
+  ERRTRC CALLED
+  NAME=GAMMA-DELTA 
+  IVAL=      123456

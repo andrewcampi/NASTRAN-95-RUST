@@ -1,0 +1,64 @@
+--- CASE 1 BEGIN ---
+
+
+
+
+                                        * * * END OF JOB * * *
+1
+ JOB TITLE = JOB TITLE ONE   LINE TWO    LINE THREE  LINE FOUR   LINE FIVE   SIX 
+ DATE: 95/ 7/ 4
+ END TIME:  1: 2: 5
+ TOTAL CPU TIME 12345 SEC.
+ 
+DBMSTF CALLED
+--- CASE 2 BEGIN ---
+
+
+
+
+                                        * * * END OF JOB * * *
+1
+ JOB TITLE = JOB TITLE ONE   LINE TWO    LINE THREE  LINE FOUR   LINE FIVE   SIX 
+ DATE: 95/ 7/ 4
+ END TIME:  1: 2: 5
+ TOTAL WALL CLOCK TIME  12345 SEC.
+ 
+DBMSTF CALLED
+--- CASE 3 BEGIN ---
+
+
+
+
+                                        * * * END OF JOB * * *
+1
+ JOB TITLE = JOB TITLE ONE   LINE TWO    LINE THREE  LINE FOUR   LINE FIVE   SIX 
+ DATE: 95/ 7/ 4
+ END TIME:  1: 2: 5
+ 
+NASLNK CALLED   -1   7   1
+DBMSTF CALLED
+--- CASE 4 BEGIN ---
+
+
+ E ONE   LINE TWO    LINE
+DBMSTF CALLED
+--- CASE 5 BEGIN ---
+
+
+ LINE TWO    LINE
+DBMSTF CALLED
+--- CASE 6 BEGIN ---
+MSGWRT CALLED
+$ END OF CHECKPOINT DICTIONARY
+
+
+
+
+                                        * * * END OF JOB * * *
+1
+ JOB TITLE = JOB TITLE ONE   LINE TWO    LINE THREE  LINE FOUR   LINE FIVE   SIX 
+ DATE: 95/ 7/ 4
+ END TIME:  1: 2: 5
+ TOTAL CPU TIME 12345 SEC.
+ 
+DBMSTF CALLED
