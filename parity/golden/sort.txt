@@ -1,0 +1,9 @@
+CASE 1 NR=  3 NWDS=  9 KEYWD=  1
+Z      1    10   100     2    20   200     3    30
+Z    300
+CASE 2 NR=  2 NWDS=  6 KEYWD=  2
+Z      4    40     5    50     6    60
+CASE 3 NR=  3 NWDS=  0 KEYWD=  1
+Z      4    40     5
+CASE 4 NR=  4 NWDS=  8 KEYWD=  1
+Z      1    10    12    13     2    20    21    11
