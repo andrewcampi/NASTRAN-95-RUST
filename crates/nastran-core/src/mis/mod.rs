@@ -56,6 +56,8 @@ pub mod rewind;
 pub mod gopen;
 pub mod skprec;
 pub mod usrmsg;
+pub mod mesage;
+pub mod msgwrt;
 pub mod sorti;
 pub mod nastim;
 pub mod dsefwr;
