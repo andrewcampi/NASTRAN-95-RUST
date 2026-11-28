@@ -1,0 +1,38 @@
+CASE 1
+
+
+
+                          DUMP OF FILE CHAIN FOR UNIT=     1
+              ( BLOCK ADDRESSES ARE IN WORDS,  BLOCK LENGTHS IN WORDS)
+
+        FIRST BLOCK ADDRESS           1001   LAST BLOCK ADDRESS              1001
+        CURRENT BLOCK ADDRESS         1021   ORIGINAL BUFFER ADDRESS            3
+
+  IN-MEM     BUFFER
+ BLOCK NO.  BLOCK NO  BLOCK ADDRESS  PREV. BLOCK   NEXT BLOCK  LENGTH
+       11         77             1001                  0             1009         100
+       12         88             1009               1001             1017         200
+       13         99             1017               1009                0         300
+
+
+
+
+CASE 2
+
+
+
+                          DUMP OF FILE CHAIN FOR UNIT=     1
+              ( BLOCK ADDRESSES ARE IN WORDS,  BLOCK LENGTHS IN WORDS)
+
+        FIRST BLOCK ADDRESS           1000   LAST BLOCK ADDRESS              1001
+        CURRENT BLOCK ADDRESS         1021   ORIGINAL BUFFER ADDRESS            3
+
+  IN-MEM     BUFFER
+ BLOCK NO.  BLOCK NO  BLOCK ADDRESS  PREV. BLOCK   NEXT BLOCK  LENGTH
+
+
+ *************** NO BLOCK ALLOCATED TO FILE **********
+
+
+
+
