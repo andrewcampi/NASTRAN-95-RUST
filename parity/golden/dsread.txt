@@ -1,0 +1,16 @@
+CASE 1 IREC=  1 IOERR=  -777 NUMREA= 1 B1=  1001 B125=  1125
+CASE 2 IREC=  3 IOERR=  -777 NUMREA= 2 B1=  3001 B125=  3125
+
+
+ ERROR IN DSREAD-BAD REC NO., UNIT=  72 REC=  -1
+ FILE NAME=DSNAME_72                                                               
+  DSMSG  101
+  MESAGE  -61
+CASE 3 IREC= -1 IOERR=  -777 NUMREA= 3 B1=    -1 B125=    -1
+
+
+, ERROR ENCOUNTERED IN DSREAD, UNIT=   72 RECORD=   99 STATUS=     5002
+ DSNAME=DSNAME_72                                                               
+  DSMSG  101
+  MESAGE  -61
+CASE 4 IREC= 99 IOERR=  -777 NUMREA= 4 B1=    -1 B125=    -1

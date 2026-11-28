@@ -1,0 +1,28 @@
+CASE 1 IREC=  1 ICCERR=     0 NUMWRI= 1
+CASE 2 IREC=  2 ICCERR=     0 NUMWRI= 2
+
+
+ ERROR IN DSWRIT, BAD RECORD NO., UNIT=  71 REC=    0
+ FILE NAME=DSNAME_71                                                               
+  DSMSG  101
+  MESAGE  -61
+
+
+, ERROR ENCOUNTERED IN DSWRCC, UNIT=   71 RECORD=    0 STATUS=        0
+ DSNAME=DSNAME_71                                                               
+  DSMSG  101
+  MESAGE  -61
+CASE 3 IREC=  0 ICCERR=     0 NUMWRI= 3
+
+
+ ERROR IN DSWRIT, BAD RECORD NO., UNIT=  71 REC=   -5
+ FILE NAME=DSNAME_71                                                               
+  DSMSG  101
+  MESAGE  -61
+
+
+, ERROR ENCOUNTERED IN DSWRCC, UNIT=   71 RECORD=   -5 STATUS=        0
+ DSNAME=DSNAME_71                                                               
+  DSMSG  101
+  MESAGE  -61
+CASE 4 IREC= -5 ICCERR=     0 NUMWRI= 4

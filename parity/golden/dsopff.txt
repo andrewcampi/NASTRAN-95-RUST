@@ -1,0 +1,16 @@
+CASE 1 UNIT= 41 ISTATUS=     0 NTRACE=0 0      0 0      0
+
+
+ FATAL ERROR IN DSOPFF, UNABLE TO OPEN UNIT=  42 IOSTAT= 5002
+ FILE NAME=dsopff_drv.dat                                                          
+CASE 2 UNIT= 42 ISTATUS=  5002 NTRACE=2 1    101 2    -61
+
+
+ FATAL ERROR IN DSOPFF, UNABLE TO OPEN UNIT=  43 IOSTAT= 5002
+ FILE NAME=dsopff_drv.dat                                                          
+CASE 3 UNIT= 43 ISTATUS=  5002 NTRACE=2 1    101 2    -61
+
+
+ FATAL ERROR IN DSOPFF, UNABLE TO OPEN UNIT=  44 IOSTAT=    2
+ FILE NAME=/nonexistent-dir-gag50/dsopff.dat                                       
+CASE 4 UNIT= 44 ISTATUS=     2 NTRACE=2 1    101 2    -61
