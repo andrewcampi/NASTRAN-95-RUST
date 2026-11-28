@@ -1,0 +1,12 @@
+CASE 1 MSG1= -999 MSG= -999
+MCB            1           7  1073741831
+BLK            1         101           1
+CASE 2 MSG1=  202 MSG=  120
+MCB            4           5         105
+BLK            1         202           1
+CASE 3 MSG1= -999 MSG= -999
+MCB            2           9          54
+BLK            1         101           1
+CASE 4 MSG1= -999 MSG= -999
+MCB            2           9          59
+BLK            1         101           1
