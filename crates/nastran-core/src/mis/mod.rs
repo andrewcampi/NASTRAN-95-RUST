@@ -33,3 +33,4 @@ pub mod pexit;
 pub mod sswtch;
 pub mod page2;
 pub mod conmsg;
+pub mod dbmdmp;

@@ -1,0 +1,122 @@
+CASE 1 NBLOCK=   3 IOBLK=   3
+IDSN        5       1       0       0
+ALLOC       0       0       0
+MDS1  00000000 00000000 00000000
+CBUF  11111111
+NLOG   4
+  LOG   5       5
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+CASE 2 NBLOCK=   3 IOBLK=   3
+IDSN        5      10       0       0
+ALLOC       0       0       0
+MDS1  00000000 00000000 00000000
+CBUF  11111111
+NLOG   4
+  LOG   5       5
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+CASE 3 NBLOCK=   3 IOBLK=   3
+IDSN        6       0       1       0
+ALLOC       0       0       0
+MDS1  00000000 0000FFFF 00000000
+CBUF  20204141
+NLOG  12
+  LOG   2       5
+  LOG   1       8
+  LOG   3       6
+  LOG   4       0
+  LOG   5       6
+  LOG   6       0
+  LOG   7       8
+  LOG   8       0
+  LOG   5       6
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+CASE 4 NBLOCK=   5 IOBLK=   5
+IDSN        6       0       1       0
+ALLOC       0       0       0
+MDS1  00000000 0000FFFF 00000000
+CBUF  20204141
+NLOG  12
+  LOG   2       5
+  LOG   1       8
+  LOG   3       6
+  LOG   4       0
+  LOG   5       6
+  LOG   6       0
+  LOG   7       8
+  LOG   8       0
+  LOG   5       6
+  LOG   6       5
+  LOG   7       8
+  LOG   8       0
+CASE 5 NBLOCK=   5 IOBLK=   3
+IDSN       83       0       0       0
+ALLOC       3       3  327680
+MDS1  00000000 00000000 00000000
+CBUF  20204141
+NLOG  12
+  LOG   2       5
+  LOG   1       8
+  LOG   3      83
+  LOG   4       0
+  LOG   5      83
+  LOG   6       0
+  LOG   7       8
+  LOG   8       0
+  LOG   5      83
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+
+
+
+ NO MORE DISK SPACE AVAILABLE IN DEFAULT DIRECTORY FOR PERMANENT FILES
+ JOB ABORTED
+CASE 6 NBLOCK=   3 IOBLK=   3
+IDSN        5       0       0       0
+ALLOC       0       0       0
+MDS1  00000000 00000000 00000000
+CBUF  11111111
+NLOG   6
+  LOG   5       5
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+  LOG   1     101
+  LOG   1     122
+
+
+
+ NO MORE DISK SPACE AVAILABLE IN DEFAULT DIRECTORY FOR PERMANENT FILES
+ JOB ABORTED
+CASE 7 NBLOCK=   3 IOBLK=   3
+IDSN        5       0       0       0
+ALLOC       0       0       0
+MDS1  00000000 00000000 00000000
+CBUF  11111111
+NLOG   5
+  LOG   5       5
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+  LOG   1     122
+CASE 8 NBLOCK=   3 IOBLK=   3
+IDSN       30       0       0       1
+ALLOC       0       0       0
+MDS1  00000000 00000000 00000000
+CBUF  11111111
+NLOG   9
+  LOG   5      30
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0
+  LOG   1     101
+  LOG   5      30
+  LOG   6       3
+  LOG   7       8
+  LOG   8       0

@@ -1,0 +1,15 @@
+CASE 1 TYP=   1 GET=    1 IRETRN=  0
+MSG   -999  -999
+BLK      101       0      -1       1
+CASE 2 TYP=  -3 GET=   67 IRETRN=  0
+MSG   -999  -999
+BLK      101       0      -1      67
+CASE 3 TYP=   5 GET=    5 IRETRN=  0
+MSG      5   118
+BLK      101       0      -1       5
+CASE 4 TYP=  -5 GET=   69 IRETRN=  0
+MSG     69   118
+BLK      101       0      -1      69
+CASE 5 TYP=   2 GET=    2 IRETRN=  1
+MSG   -999  -999
+BLK      101    -999      -1       2
