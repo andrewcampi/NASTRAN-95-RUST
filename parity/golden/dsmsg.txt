@@ -1,0 +1,1199 @@
+SECTION 1 NAME=    42
+CALL IFLAG=     1
+                                         OPEN  (NONE)    3
+CALL IFLAG=     2
+                                        CLOSE  (NONE)    3
+CALL IFLAG=     3
+ I/O SUBSYSTEM ERROR NUMBER         3
+ BUFFER CONFLICTS WITH EXISTING BUFFERS ON FILE  (NONE)  LOGICAL UNIT   1
+MESAGE   -61     0
+CALL IFLAG=     5
+ I/O SUBSYSTEM ERROR NUMBER         5
+ FILE IS ALREADY OPENED-FILE  (NONE)  UNIT=   1
+MESAGE   -61     0
+CALL IFLAG=     6
+ I/O SUBSYSTEM ERROR NUMBER         6
+ ATTEMPT TO WRITE LESS THAN ONE WORD ON FILE  (NONE)  UNIT=    1
+MESAGE   -61     0
+CALL IFLAG=     8
+
+
+ ****** GINO SUBSYSTEM WILL EXTEND FILE  (NONE)  ON UNIT   1 TO UNIT   2 ******
+CALL IFLAG=     9
+ I/O SUBSYSTEM ERROR NUMBER         9
+
+
+ INSUFFICIENT SPACE ALLOCATION ON FILE NPTP -, NUMBER OF BLOCKS WRITTEN WERE          4
+MESAGE   -61     0
+CALL IFLAG=     4
+ I/O SUBSYSTEM ERROR NUMBER         4
+ ATTEMPT TO READ FILE OPENED FOR WRITE FILE= (NONE)  UNIT=   1
+ I/O ERROR #     0 ON FILE       2A NAME= (NONE)  UNIT=   1
+
+
+ CONTENTS OF MDSFCB
+DSHXDD    1    3
+DSHXDD    2    3
+DSHXDD    3    3
+DSHXDD    4    3
+DSHXDD    5    3
+DSHXDD    6    3
+DSHXDD    7    3
+DSHXDD    8    3
+DSHXDD    9    3
+DSHXDD   10    3
+DSHXDD   11    3
+DSHXDD   12    3
+DSHXDD   13    3
+DSHXDD   14    3
+DSHXDD   15    3
+DSHXDD   16    3
+DSHXDD   17    3
+DSHXDD   18    3
+DSHXDD   19    3
+DSHXDD   20    3
+DSHXDD   21    3
+DSHXDD   22    3
+DSHXDD   23    3
+DSHXDD   24    3
+DSHXDD   25    3
+DSHXDD   26    3
+DSHXDD   27    3
+DSHXDD   28    3
+DSHXDD   29    3
+DSHXDD   30    3
+DSHXDD   31    3
+DSHXDD   32    3
+DSHXDD   33    3
+DSHXDD   34    3
+DSHXDD   35    3
+DSHXDD   36    3
+DSHXDD   37    3
+DSHXDD   38    3
+DSHXDD   39    3
+DSHXDD   40    3
+DSHXDD   41    3
+DSHXDD   42    3
+DSHXDD   43    3
+DSHXDD   44    3
+DSHXDD   45    3
+DSHXDD   46    3
+DSHXDD   47    3
+DSHXDD   48    3
+DSHXDD   49    3
+DSHXDD   50    3
+DSHXDD   51    3
+DSHXDD   52    3
+DSHXDD   53    3
+DSHXDD   54    3
+DSHXDD   55    3
+DSHXDD   56    3
+DSHXDD   57    3
+DSHXDD   58    3
+DSHXDD   59    3
+DSHXDD   60    3
+DSHXDD   61    3
+DSHXDD   62    3
+DSHXDD   63    3
+DSHXDD   64    3
+DSHXDD   65    3
+DSHXDD   66    3
+DSHXDD   67    3
+DSHXDD   68    3
+DSHXDD   69    3
+DSHXDD   70    3
+DSHXDD   71    3
+DSHXDD   72    3
+DSHXDD   73    3
+DSHXDD   74    3
+DSHXDD   75    3
+DSHXDD   76    3
+DSHXDD   77    3
+DSHXDD   78    3
+DSHXDD   79    3
+DSHXDD   80    3
+DSHXDD   81    3
+DSHXDD   82    3
+DSHXDD   83    3
+DSHXDD   84    3
+DSHXDD   85    3
+DSHXDD   86    3
+DSHXDD   87    3
+DSHXDD   88    3
+DSHXDD   89    3
+
+
+ CONTENTS OF FCB
+  1-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  2-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  3-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  4-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  5-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  6-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  7-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  8-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  9-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 10-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 11-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 12-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 13-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 14-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 15-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 16-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 17-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 18-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 19-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 20-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 21-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 22-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 23-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 24-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 25-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 26-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 27-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 28-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 29-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 30-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 31-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 32-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 33-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 34-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 35-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 36-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 37-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 38-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 39-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 40-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 41-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 42-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 43-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 44-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 45-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 46-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 47-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 48-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 49-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 50-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 51-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 52-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 53-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 54-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 55-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 56-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 57-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 58-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 59-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 60-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 61-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 62-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 63-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 64-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 65-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 66-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 67-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 68-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 69-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 70-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 71-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 72-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 73-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 74-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 75-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 76-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 77-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 78-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 79-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 80-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+
+ CONTENTS OF / DBM / FOLLOW:
+ IDBBAS =       0 IDBFRE =       0 IDBDIR =       0 INDBAS =       1
+ INDCLR =       0 INDCBP =       0 NBLOCK =       4 LENALC =       0
+ IOCODE =       3 IFILEX =       1 NAME   =      42 MAXALC =       0
+ MAXBLK =       0 MAXDSK =       0 IDBLEN =       0 IDBADR =       0
+ IBASBF =       0 INDDIR =       0 NUMOPN =       0 NUMCLS =       0
+ NUMWRI =       0 NUMREA =       0 LENOPC =       0
+
+
+ CONTENTS OF SOFCOM 
+DSHXDP   16
+
+
+ CONTENTS OF SYS 
+DSHXDP    1
+
+
+ CONTENTS OF /DSIO/
+DSHXDP   59
+
+
+ CONTENTS OF /DDIOSV/
+    1         0         0
+    2         0         0
+    3         0         0
+    4         0         0
+    5         0         0
+    6         0         0
+    7         0         0
+    8         0         0
+    9         0         0
+   10         0         0
+   11         0         0
+   12         0         0
+   13         0         0
+   14         0         0
+   15         0         0
+   16         0         0
+   17         0         0
+   18         0         0
+   19         0         0
+   20         0         0
+   21         0         0
+   22         0         0
+   23         0         0
+   24         0         0
+   25         0         0
+   26         0         0
+   27         0         0
+   28         0         0
+   29         0         0
+   30         0         0
+   31         0         0
+   32         0         0
+   33         0         0
+   34         0         0
+   35         0         0
+   36         0         0
+   37         0         0
+   38         0         0
+   39         0         0
+   40         0         0
+   41         0         0
+   42         0         0
+   43         0         0
+   44         0         0
+   45         0         0
+   46         0         0
+   47         0         0
+   48         0         0
+   49         0         0
+   50         0         0
+   51         0         0
+   52         0         0
+   53         0         0
+   54         0         0
+   55         0         0
+   56         0         0
+   57         0         0
+   58         0         0
+   59         0         0
+   60         0         0
+   61         0         0
+   62         0         0
+   63         0         0
+   64         0         0
+   65         0         0
+   66         0         0
+   67         0         0
+   68         0         0
+   69         0         0
+   70         0         0
+   71         0         0
+   72         0         0
+   73         0         0
+   74         0         0
+   75         0         0
+   76         0         0
+   77         0         0
+   78         0         0
+   79         0         0
+   80         0         0
+
+
+ CONTENTS OF I/O BUFFER
+DSHXDD    1    8
+DSHXDD    9    8
+DSHXDD   17    8
+DSHXDD   25    8
+DBMDIA
+MESAGE   -61     0
+CALL IFLAG=     7
+ I/O SUBSYSTEM ERROR NUMBER         7
+ ATTEMPT TO WRITE ON FILE OPENED FOR READ -FILE= (NONE)  UNIT =   1
+ I/O ERROR #     0 ON FILE       2A NAME= (NONE)  UNIT=   1
+
+
+ CONTENTS OF MDSFCB
+DSHXDD    1    3
+DSHXDD    2    3
+DSHXDD    3    3
+DSHXDD    4    3
+DSHXDD    5    3
+DSHXDD    6    3
+DSHXDD    7    3
+DSHXDD    8    3
+DSHXDD    9    3
+DSHXDD   10    3
+DSHXDD   11    3
+DSHXDD   12    3
+DSHXDD   13    3
+DSHXDD   14    3
+DSHXDD   15    3
+DSHXDD   16    3
+DSHXDD   17    3
+DSHXDD   18    3
+DSHXDD   19    3
+DSHXDD   20    3
+DSHXDD   21    3
+DSHXDD   22    3
+DSHXDD   23    3
+DSHXDD   24    3
+DSHXDD   25    3
+DSHXDD   26    3
+DSHXDD   27    3
+DSHXDD   28    3
+DSHXDD   29    3
+DSHXDD   30    3
+DSHXDD   31    3
+DSHXDD   32    3
+DSHXDD   33    3
+DSHXDD   34    3
+DSHXDD   35    3
+DSHXDD   36    3
+DSHXDD   37    3
+DSHXDD   38    3
+DSHXDD   39    3
+DSHXDD   40    3
+DSHXDD   41    3
+DSHXDD   42    3
+DSHXDD   43    3
+DSHXDD   44    3
+DSHXDD   45    3
+DSHXDD   46    3
+DSHXDD   47    3
+DSHXDD   48    3
+DSHXDD   49    3
+DSHXDD   50    3
+DSHXDD   51    3
+DSHXDD   52    3
+DSHXDD   53    3
+DSHXDD   54    3
+DSHXDD   55    3
+DSHXDD   56    3
+DSHXDD   57    3
+DSHXDD   58    3
+DSHXDD   59    3
+DSHXDD   60    3
+DSHXDD   61    3
+DSHXDD   62    3
+DSHXDD   63    3
+DSHXDD   64    3
+DSHXDD   65    3
+DSHXDD   66    3
+DSHXDD   67    3
+DSHXDD   68    3
+DSHXDD   69    3
+DSHXDD   70    3
+DSHXDD   71    3
+DSHXDD   72    3
+DSHXDD   73    3
+DSHXDD   74    3
+DSHXDD   75    3
+DSHXDD   76    3
+DSHXDD   77    3
+DSHXDD   78    3
+DSHXDD   79    3
+DSHXDD   80    3
+DSHXDD   81    3
+DSHXDD   82    3
+DSHXDD   83    3
+DSHXDD   84    3
+DSHXDD   85    3
+DSHXDD   86    3
+DSHXDD   87    3
+DSHXDD   88    3
+DSHXDD   89    3
+
+
+ CONTENTS OF FCB
+  1-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  2-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  3-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  4-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  5-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  6-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  7-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  8-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  9-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 10-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 11-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 12-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 13-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 14-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 15-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 16-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 17-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 18-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 19-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 20-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 21-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 22-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 23-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 24-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 25-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 26-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 27-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 28-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 29-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 30-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 31-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 32-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 33-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 34-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 35-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 36-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 37-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 38-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 39-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 40-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 41-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 42-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 43-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 44-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 45-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 46-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 47-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 48-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 49-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 50-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 51-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 52-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 53-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 54-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 55-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 56-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 57-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 58-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 59-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 60-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 61-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 62-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 63-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 64-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 65-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 66-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 67-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 68-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 69-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 70-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 71-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 72-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 73-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 74-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 75-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 76-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 77-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 78-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 79-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 80-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+
+ CONTENTS OF / DBM / FOLLOW:
+ IDBBAS =       0 IDBFRE =       0 IDBDIR =       0 INDBAS =       1
+ INDCLR =       0 INDCBP =       0 NBLOCK =       4 LENALC =       0
+ IOCODE =       3 IFILEX =       1 NAME   =      42 MAXALC =       0
+ MAXBLK =       0 MAXDSK =       0 IDBLEN =       0 IDBADR =       0
+ IBASBF =       0 INDDIR =       0 NUMOPN =       0 NUMCLS =       0
+ NUMWRI =       0 NUMREA =       0 LENOPC =       0
+
+
+ CONTENTS OF SOFCOM 
+DSHXDP   16
+
+
+ CONTENTS OF SYS 
+DSHXDP    1
+
+
+ CONTENTS OF /DSIO/
+DSHXDP   59
+
+
+ CONTENTS OF /DDIOSV/
+    1         0         0
+    2         0         0
+    3         0         0
+    4         0         0
+    5         0         0
+    6         0         0
+    7         0         0
+    8         0         0
+    9         0         0
+   10         0         0
+   11         0         0
+   12         0         0
+   13         0         0
+   14         0         0
+   15         0         0
+   16         0         0
+   17         0         0
+   18         0         0
+   19         0         0
+   20         0         0
+   21         0         0
+   22         0         0
+   23         0         0
+   24         0         0
+   25         0         0
+   26         0         0
+   27         0         0
+   28         0         0
+   29         0         0
+   30         0         0
+   31         0         0
+   32         0         0
+   33         0         0
+   34         0         0
+   35         0         0
+   36         0         0
+   37         0         0
+   38         0         0
+   39         0         0
+   40         0         0
+   41         0         0
+   42         0         0
+   43         0         0
+   44         0         0
+   45         0         0
+   46         0         0
+   47         0         0
+   48         0         0
+   49         0         0
+   50         0         0
+   51         0         0
+   52         0         0
+   53         0         0
+   54         0         0
+   55         0         0
+   56         0         0
+   57         0         0
+   58         0         0
+   59         0         0
+   60         0         0
+   61         0         0
+   62         0         0
+   63         0         0
+   64         0         0
+   65         0         0
+   66         0         0
+   67         0         0
+   68         0         0
+   69         0         0
+   70         0         0
+   71         0         0
+   72         0         0
+   73         0         0
+   74         0         0
+   75         0         0
+   76         0         0
+   77         0         0
+   78         0         0
+   79         0         0
+   80         0         0
+
+
+ CONTENTS OF I/O BUFFER
+DSHXDD    1    8
+DSHXDD    9    8
+DSHXDD   17    8
+DSHXDD   25    8
+DBMDIA
+MESAGE   -61     0
+CALL IFLAG=   102
+ I/O SUBSYSTEM ERROR NUMBER       102
+ INCORRECT BLOCK NUMBER ENCOUNTERED ON FILE  (NONE)  UNIT=   1
+ I/O ERROR #     0 ON FILE       2A NAME= (NONE)  UNIT=   1
+
+
+ CONTENTS OF MDSFCB
+DSHXDD    1    3
+DSHXDD    2    3
+DSHXDD    3    3
+DSHXDD    4    3
+DSHXDD    5    3
+DSHXDD    6    3
+DSHXDD    7    3
+DSHXDD    8    3
+DSHXDD    9    3
+DSHXDD   10    3
+DSHXDD   11    3
+DSHXDD   12    3
+DSHXDD   13    3
+DSHXDD   14    3
+DSHXDD   15    3
+DSHXDD   16    3
+DSHXDD   17    3
+DSHXDD   18    3
+DSHXDD   19    3
+DSHXDD   20    3
+DSHXDD   21    3
+DSHXDD   22    3
+DSHXDD   23    3
+DSHXDD   24    3
+DSHXDD   25    3
+DSHXDD   26    3
+DSHXDD   27    3
+DSHXDD   28    3
+DSHXDD   29    3
+DSHXDD   30    3
+DSHXDD   31    3
+DSHXDD   32    3
+DSHXDD   33    3
+DSHXDD   34    3
+DSHXDD   35    3
+DSHXDD   36    3
+DSHXDD   37    3
+DSHXDD   38    3
+DSHXDD   39    3
+DSHXDD   40    3
+DSHXDD   41    3
+DSHXDD   42    3
+DSHXDD   43    3
+DSHXDD   44    3
+DSHXDD   45    3
+DSHXDD   46    3
+DSHXDD   47    3
+DSHXDD   48    3
+DSHXDD   49    3
+DSHXDD   50    3
+DSHXDD   51    3
+DSHXDD   52    3
+DSHXDD   53    3
+DSHXDD   54    3
+DSHXDD   55    3
+DSHXDD   56    3
+DSHXDD   57    3
+DSHXDD   58    3
+DSHXDD   59    3
+DSHXDD   60    3
+DSHXDD   61    3
+DSHXDD   62    3
+DSHXDD   63    3
+DSHXDD   64    3
+DSHXDD   65    3
+DSHXDD   66    3
+DSHXDD   67    3
+DSHXDD   68    3
+DSHXDD   69    3
+DSHXDD   70    3
+DSHXDD   71    3
+DSHXDD   72    3
+DSHXDD   73    3
+DSHXDD   74    3
+DSHXDD   75    3
+DSHXDD   76    3
+DSHXDD   77    3
+DSHXDD   78    3
+DSHXDD   79    3
+DSHXDD   80    3
+DSHXDD   81    3
+DSHXDD   82    3
+DSHXDD   83    3
+DSHXDD   84    3
+DSHXDD   85    3
+DSHXDD   86    3
+DSHXDD   87    3
+DSHXDD   88    3
+DSHXDD   89    3
+
+
+ CONTENTS OF FCB
+  1-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  2-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  3-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  4-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  5-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  6-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  7-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  8-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  9-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 10-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 11-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 12-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 13-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 14-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 15-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 16-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 17-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 18-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 19-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 20-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 21-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 22-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 23-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 24-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 25-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 26-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 27-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 28-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 29-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 30-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 31-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 32-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 33-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 34-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 35-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 36-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 37-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 38-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 39-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 40-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 41-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 42-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 43-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 44-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 45-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 46-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 47-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 48-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 49-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 50-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 51-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 52-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 53-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 54-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 55-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 56-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 57-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 58-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 59-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 60-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 61-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 62-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 63-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 64-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 65-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 66-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 67-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 68-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 69-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 70-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 71-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 72-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 73-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 74-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 75-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 76-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 77-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 78-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 79-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 80-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+
+ CONTENTS OF / DBM / FOLLOW:
+ IDBBAS =       0 IDBFRE =       0 IDBDIR =       0 INDBAS =       1
+ INDCLR =       0 INDCBP =       0 NBLOCK =       4 LENALC =       0
+ IOCODE =       3 IFILEX =       1 NAME   =      42 MAXALC =       0
+ MAXBLK =       0 MAXDSK =       0 IDBLEN =       0 IDBADR =       0
+ IBASBF =       0 INDDIR =       0 NUMOPN =       0 NUMCLS =       0
+ NUMWRI =       0 NUMREA =       0 LENOPC =       0
+
+
+ CONTENTS OF SOFCOM 
+DSHXDP   16
+
+
+ CONTENTS OF SYS 
+DSHXDP    1
+
+
+ CONTENTS OF /DSIO/
+DSHXDP   59
+
+
+ CONTENTS OF /DDIOSV/
+    1         0         0
+    2         0         0
+    3         0         0
+    4         0         0
+    5         0         0
+    6         0         0
+    7         0         0
+    8         0         0
+    9         0         0
+   10         0         0
+   11         0         0
+   12         0         0
+   13         0         0
+   14         0         0
+   15         0         0
+   16         0         0
+   17         0         0
+   18         0         0
+   19         0         0
+   20         0         0
+   21         0         0
+   22         0         0
+   23         0         0
+   24         0         0
+   25         0         0
+   26         0         0
+   27         0         0
+   28         0         0
+   29         0         0
+   30         0         0
+   31         0         0
+   32         0         0
+   33         0         0
+   34         0         0
+   35         0         0
+   36         0         0
+   37         0         0
+   38         0         0
+   39         0         0
+   40         0         0
+   41         0         0
+   42         0         0
+   43         0         0
+   44         0         0
+   45         0         0
+   46         0         0
+   47         0         0
+   48         0         0
+   49         0         0
+   50         0         0
+   51         0         0
+   52         0         0
+   53         0         0
+   54         0         0
+   55         0         0
+   56         0         0
+   57         0         0
+   58         0         0
+   59         0         0
+   60         0         0
+   61         0         0
+   62         0         0
+   63         0         0
+   64         0         0
+   65         0         0
+   66         0         0
+   67         0         0
+   68         0         0
+   69         0         0
+   70         0         0
+   71         0         0
+   72         0         0
+   73         0         0
+   74         0         0
+   75         0         0
+   76         0         0
+   77         0         0
+   78         0         0
+   79         0         0
+   80         0         0
+
+
+ CONTENTS OF I/O BUFFER
+DSHXDD    1    8
+DSHXDD    9    8
+DSHXDD   17    8
+DSHXDD   25    8
+DBMDIA
+MESAGE   -61     0
+CALL IFLAG=   777
+ I/O ERROR #     0 ON FILE       2A NAME= (NONE)  UNIT=   1
+
+
+ CONTENTS OF MDSFCB
+DSHXDD    1    3
+DSHXDD    2    3
+DSHXDD    3    3
+DSHXDD    4    3
+DSHXDD    5    3
+DSHXDD    6    3
+DSHXDD    7    3
+DSHXDD    8    3
+DSHXDD    9    3
+DSHXDD   10    3
+DSHXDD   11    3
+DSHXDD   12    3
+DSHXDD   13    3
+DSHXDD   14    3
+DSHXDD   15    3
+DSHXDD   16    3
+DSHXDD   17    3
+DSHXDD   18    3
+DSHXDD   19    3
+DSHXDD   20    3
+DSHXDD   21    3
+DSHXDD   22    3
+DSHXDD   23    3
+DSHXDD   24    3
+DSHXDD   25    3
+DSHXDD   26    3
+DSHXDD   27    3
+DSHXDD   28    3
+DSHXDD   29    3
+DSHXDD   30    3
+DSHXDD   31    3
+DSHXDD   32    3
+DSHXDD   33    3
+DSHXDD   34    3
+DSHXDD   35    3
+DSHXDD   36    3
+DSHXDD   37    3
+DSHXDD   38    3
+DSHXDD   39    3
+DSHXDD   40    3
+DSHXDD   41    3
+DSHXDD   42    3
+DSHXDD   43    3
+DSHXDD   44    3
+DSHXDD   45    3
+DSHXDD   46    3
+DSHXDD   47    3
+DSHXDD   48    3
+DSHXDD   49    3
+DSHXDD   50    3
+DSHXDD   51    3
+DSHXDD   52    3
+DSHXDD   53    3
+DSHXDD   54    3
+DSHXDD   55    3
+DSHXDD   56    3
+DSHXDD   57    3
+DSHXDD   58    3
+DSHXDD   59    3
+DSHXDD   60    3
+DSHXDD   61    3
+DSHXDD   62    3
+DSHXDD   63    3
+DSHXDD   64    3
+DSHXDD   65    3
+DSHXDD   66    3
+DSHXDD   67    3
+DSHXDD   68    3
+DSHXDD   69    3
+DSHXDD   70    3
+DSHXDD   71    3
+DSHXDD   72    3
+DSHXDD   73    3
+DSHXDD   74    3
+DSHXDD   75    3
+DSHXDD   76    3
+DSHXDD   77    3
+DSHXDD   78    3
+DSHXDD   79    3
+DSHXDD   80    3
+DSHXDD   81    3
+DSHXDD   82    3
+DSHXDD   83    3
+DSHXDD   84    3
+DSHXDD   85    3
+DSHXDD   86    3
+DSHXDD   87    3
+DSHXDD   88    3
+DSHXDD   89    3
+
+
+ CONTENTS OF FCB
+  1-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  2-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  3-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  4-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  5-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  6-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  7-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  8-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+  9-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 10-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 11-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 12-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 13-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 14-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 15-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 16-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 17-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 18-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 19-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 20-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 21-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 22-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 23-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 24-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 25-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 26-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 27-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 28-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 29-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 30-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 31-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 32-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 33-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 34-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 35-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 36-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 37-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 38-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 39-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 40-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 41-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 42-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 43-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 44-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 45-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 46-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 47-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 48-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 49-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 50-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 51-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 52-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 53-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 54-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 55-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 56-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 57-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 58-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 59-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 60-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 61-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 62-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 63-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 64-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 65-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 66-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 67-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 68-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 69-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 70-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 71-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 72-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 73-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 74-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 75-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 76-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 77-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 78-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 79-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+ 80-  0      0    0    0    0    0           0 0      0      0      0      0            0       0       0
+
+ CONTENTS OF / DBM / FOLLOW:
+ IDBBAS =       0 IDBFRE =       0 IDBDIR =       0 INDBAS =       1
+ INDCLR =       0 INDCBP =       0 NBLOCK =       4 LENALC =       0
+ IOCODE =       3 IFILEX =       1 NAME   =      42 MAXALC =       0
+ MAXBLK =       0 MAXDSK =       0 IDBLEN =       0 IDBADR =       0
+ IBASBF =       0 INDDIR =       0 NUMOPN =       0 NUMCLS =       0
+ NUMWRI =       0 NUMREA =       0 LENOPC =       0
+
+
+ CONTENTS OF SOFCOM 
+DSHXDP   16
+
+
+ CONTENTS OF SYS 
+DSHXDP    1
+
+
+ CONTENTS OF /DSIO/
+DSHXDP   59
+
+
+ CONTENTS OF /DDIOSV/
+    1         0         0
+    2         0         0
+    3         0         0
+    4         0         0
+    5         0         0
+    6         0         0
+    7         0         0
+    8         0         0
+    9         0         0
+   10         0         0
+   11         0         0
+   12         0         0
+   13         0         0
+   14         0         0
+   15         0         0
+   16         0         0
+   17         0         0
+   18         0         0
+   19         0         0
+   20         0         0
+   21         0         0
+   22         0         0
+   23         0         0
+   24         0         0
+   25         0         0
+   26         0         0
+   27         0         0
+   28         0         0
+   29         0         0
+   30         0         0
+   31         0         0
+   32         0         0
+   33         0         0
+   34         0         0
+   35         0         0
+   36         0         0
+   37         0         0
+   38         0         0
+   39         0         0
+   40         0         0
+   41         0         0
+   42         0         0
+   43         0         0
+   44         0         0
+   45         0         0
+   46         0         0
+   47         0         0
+   48         0         0
+   49         0         0
+   50         0         0
+   51         0         0
+   52         0         0
+   53         0         0
+   54         0         0
+   55         0         0
+   56         0         0
+   57         0         0
+   58         0         0
+   59         0         0
+   60         0         0
+   61         0         0
+   62         0         0
+   63         0         0
+   64         0         0
+   65         0         0
+   66         0         0
+   67         0         0
+   68         0         0
+   69         0         0
+   70         0         0
+   71         0         0
+   72         0         0
+   73         0         0
+   74         0         0
+   75         0         0
+   76         0         0
+   77         0         0
+   78         0         0
+   79         0         0
+   80         0         0
+
+
+ CONTENTS OF I/O BUFFER
+DSHXDD    1    8
+DSHXDD    9    8
+DSHXDD   17    8
+DSHXDD   25    8
+DBMDIA
+LOGLIN=     2
+SECTION 2 NAME=     0
+CALL IFLAG=     1
+                                         OPEN            3
+CALL IFLAG=     2
+                                        CLOSE            3
+CALL IFLAG=     8
+
+
+ ****** GINO SUBSYSTEM WILL EXTEND FILE          ON UNIT   1 TO UNIT   2 ******
+LOGLIN=     4

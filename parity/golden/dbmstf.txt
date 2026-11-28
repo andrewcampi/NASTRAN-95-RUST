@@ -1,0 +1,44 @@
+CASE 1
+1     STATISTICS ON IN-MEMORY DATA BASE AND DISK I/O USAGE
+
+         LENGTH (IN WORDS) OF OPEN CORE ALLOCATED               500
+         LENGTH (IN WORDS) OF IN-MEMORY DATA BASE ALLOCATED      12
+         NUMBER OF BLOCKS USED IN THE IN-MEMORY DATA BASE         3
+         NUMBER OF BLOCKS ALLOCATED FOR THE IN-MEMORY DATA        8
+         PERCENTAGE OF IN-MEMORY DATA USED                       37%
+         TOTAL BLOCKS WRITTEN TO DISK                            40
+         BLOCK SIZE (IN WORDS)                                  996
+         NUMBER OF OPENS TO DISK FILES                            2
+         NUMBER OF CLOSES TO DISK FILES                           1
+         NUMBER OF WRITES TO DISK FILES                          17
+         NUMBER OF READS FROM DISK FILES                         23
+         MEMORY (IN WORDS) NOT USED BY IN-MEM. DATA BASE        500
+CASE 2
+1     STATISTICS ON IN-MEMORY DATA BASE AND DISK I/O USAGE
+
+         LENGTH (IN WORDS) OF OPEN CORE ALLOCATED                 0
+         LENGTH (IN WORDS) OF IN-MEMORY DATA BASE ALLOCATED       0
+         NUMBER OF BLOCKS USED IN THE IN-MEMORY DATA BASE         1
+         NUMBER OF BLOCKS ALLOCATED FOR THE IN-MEMORY DATA        1
+         PERCENTAGE OF IN-MEMORY DATA USED                      100%
+         TOTAL BLOCKS WRITTEN TO DISK                             0
+         BLOCK SIZE (IN WORDS)                                  996
+         NUMBER OF OPENS TO DISK FILES                            0
+         NUMBER OF CLOSES TO DISK FILES                           0
+         NUMBER OF WRITES TO DISK FILES                           0
+         NUMBER OF READS FROM DISK FILES                          0
+CASE 3
+1     STATISTICS ON IN-MEMORY DATA BASE AND DISK I/O USAGE
+
+         LENGTH (IN WORDS) OF OPEN CORE ALLOCATED            123456
+         LENGTH (IN WORDS) OF IN-MEMORY DATA BASE ALLOCATED       7
+         NUMBER OF BLOCKS USED IN THE IN-MEMORY DATA BASE         5
+         NUMBER OF BLOCKS ALLOCATED FOR THE IN-MEMORY DATA        5
+         PERCENTAGE OF IN-MEMORY DATA USED                      100%
+         TOTAL BLOCKS WRITTEN TO DISK                           999
+         BLOCK SIZE (IN WORDS)                                  996
+         NUMBER OF OPENS TO DISK FILES                           11
+         NUMBER OF CLOSES TO DISK FILES                          10
+         NUMBER OF WRITES TO DISK FILES                        1234
+         NUMBER OF READS FROM DISK FILES                       4321
+         MEMORY (IN WORDS) NOT USED BY IN-MEM. DATA BASE          0
