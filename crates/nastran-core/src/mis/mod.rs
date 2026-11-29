@@ -14,6 +14,7 @@ pub mod ssghtp;
 pub mod dipole;
 pub mod shstts;
 pub mod insert;
+pub mod ifp;
 pub mod gpwg1c;
 pub mod sub;
 pub mod dbmmov;
