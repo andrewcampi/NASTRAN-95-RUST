@@ -1,0 +1,14 @@
+CASE  1 PRLC RET 1 FLG     0 BUF    -1    -1 ID   501 CNT  0  0  0  1  0  0 MSG   0      0
+CASE  2 PRLC RET 1 FLG     0 BUF    -1    -1 ID   502 CNT  0  0  0  1  0  0 MSG   0      0
+CASE  3 PRLC RET 0 FLG     0 BUF   503    -1 ID   503 CNT  1  1  0  1  0  0 MSG   0      0
+CASE  4 PRLC RET 1 FLG     0 BUF    -1    -1 ID   504 CNT  1  0  0  1  0  0 MSG   0      0
+CASE  6 LCTE RET 1 FLG    -1 BUF   606    -1 ID   900 CNT  0  0  0  1  0  0 MSG   0      0
+CASE  7 LCTE RET 1 FLG    -1 BUF   607    -1 ID   900 CNT  0  0  0  1  0  0 MSG   0      0
+CASE  8 LCTE RET 0 FLG   902 BUF   608    -1 ID   900 CNT  0  0  0  1  0  1 MSG   0      0
+CASE  9 LCTE RET 0 FLG   903 BUF   609    -1 ID   900 CNT  0  1  0  1  0  2 MSG   0      0
+CASE 10 LCTE RET 0 FLG   904 BUF   610    -1 ID   900 CNT  0  2  0  1  0  3 MSG   0      0
+CASE 11 LCTE RET 0 FLG   905 BUF   611    -1 ID   900 CNT  0  1  1  1  0  2 MSG   0      0
+CASE 12 LCTE RET 0 FLG   906 BUF   612    -1 ID   900 CNT  0  2  1  1  0  3 MSG   0      0
+CASE 13 LCTE RET 1 FLG    -1 BUF   613    -1 ID   900 CNT  0  2  0  1  1  2 MSG  30     72
+CASE 14 LCTE RET 0 FLG   907 BUF   614    -1 ID   900 CNT  0  0  0  1  0  1 MSG   0      0
+MESAGE   -2    505 PRELOC  
