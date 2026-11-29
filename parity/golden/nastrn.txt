@@ -1,0 +1,76 @@
+CASE 1 IDBLEN    13999500 LENOPC         500 LASTAD         111 IDBADR         222 LOUT  3 IRDICT  4 SPERLK  1 ISYSTM11  1 SYSTM18  1.25000000E+01 ISYSTM32        3600
+DSNAME  1 none                                                                            
+DSNAME  2 /tmp/scratch/scr2                                                               
+DSNAME  3 /dev/null                                                                       
+DSNAME  4 none                                                                            
+DSNAME  5 /tmp/scratch/scr5                                                               
+DSNAME  6 /tmp/scratch/scr6                                                               
+DSNAME  7 none                                                                            
+DSNAME  8 none                                                                            
+DSNAME  9 /tmp/scratch/scr9                                                               
+DSNAME 10 none                                                                            
+DSNAME 11 none                                                                            
+DSNAME 12 none                                                                            
+DSNAME 13 none                                                                            
+DSNAME 14 none                                                                            
+DSNAME 15 none                                                                            
+DSNAME 16 none                                                                            
+DSNAME 17 none                                                                            
+DSNAME 18 none                                                                            
+DSNAME 19 none                                                                            
+DSNAME 20 none                                                                            
+DSNAME 21 none                                                                            
+DSNAME 22 /tmp/scratch/scr22                                                              
+DSNAME 89 /tmp/scratch/scr89                                                              
+DSNAME 90 /tmp/scratch/scr90                                                              
+SOFDSN  1 sof1                                                                            
+SOFDSN  2 sof2                                                                            
+SOFDSN  3 sof3                                                                            
+SOFDSN  4 sof4                                                                            
+SOFDSN  5 sof5                                                                            
+SOFDSN  6 sof6                                                                            
+SOFDSN  7 sof7                                                                            
+SOFDSN  8 sof8                                                                            
+SOFDSN  9 sof9                                                                            
+SOFDSN 10 sof10                                                                           
+TRACE  5  4  5  1  2  3
+LOCFX  2          111          222
+  LARGEST VALUE FOR OPEN CORE ALLOWED IS:    14000000
+MESAGE  -61    0            0
+CASE 2 IDBLEN          -1 LENOPC    14000001 LASTAD         333 IDBADR         444 LOUT  3 IRDICT  4 SPERLK  1 ISYSTM11  1 SYSTM18  1.25000000E+01 ISYSTM32        3600
+DSNAME  1 none                                                                            
+DSNAME  2 /tmp/scratch/scr2                                                               
+DSNAME  3 /dev/null                                                                       
+DSNAME  4 none                                                                            
+DSNAME  5 /tmp/scratch/scr5                                                               
+DSNAME  6 /tmp/scratch/scr6                                                               
+DSNAME  7 none                                                                            
+DSNAME  8 none                                                                            
+DSNAME  9 /tmp/scratch/scr9                                                               
+DSNAME 10 none                                                                            
+DSNAME 11 none                                                                            
+DSNAME 12 none                                                                            
+DSNAME 13 none                                                                            
+DSNAME 14 none                                                                            
+DSNAME 15 none                                                                            
+DSNAME 16 none                                                                            
+DSNAME 17 none                                                                            
+DSNAME 18 none                                                                            
+DSNAME 19 none                                                                            
+DSNAME 20 none                                                                            
+DSNAME 21 none                                                                            
+DSNAME 22 /tmp/scratch/scr22                                                              
+DSNAME 89 /tmp/scratch/scr89                                                              
+DSNAME 90 /tmp/scratch/scr90                                                              
+SOFDSN  1 sof1                                                                            
+SOFDSN  2 sof2                                                                            
+SOFDSN  3 sof3                                                                            
+SOFDSN  4 sof4                                                                            
+SOFDSN  5 sof5                                                                            
+SOFDSN  6 sof6                                                                            
+SOFDSN  7 sof7                                                                            
+SOFDSN  8 sof8                                                                            
+SOFDSN  9 sof9                                                                            
+SOFDSN 10 sof10                                                                           
+TRACE  6  4  5  1  6  2  3
+LOCFX  2          333          444

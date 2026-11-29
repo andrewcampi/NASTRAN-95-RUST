@@ -111,3 +111,4 @@ pub mod dsbrc1;
 pub mod dsxfsz;
 pub mod dsmsg;
 pub mod xcsa;
+pub mod nastrn;
