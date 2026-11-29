@@ -60,6 +60,8 @@ pub mod mesage;
 pub mod msgwrt;
 pub mod sorti;
 pub mod nastim;
+pub mod cputim;
+pub mod waltim;
 pub mod dsefwr;
 pub mod dsmsg1;
 pub mod dbmnam;
