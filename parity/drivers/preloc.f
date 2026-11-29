@@ -1,0 +1,218 @@
+      PROGRAM PRELOC_DRV
+C     Fixed-input driver for PRELOC / LOCATE.
+C     Every GINO primitive is stubbed so the output is deterministic.
+      INTEGER      BUF(2),TRL(7),ID(2),FLG,TWO(32),J
+      INTEGER      NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER      FNO(8),I,K,RC
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      COMMON /TWO/ TWO
+      EXTERNAL     ANDF
+      INTEGER      ANDF
+C
+C     TWO(I) = 2**(32-I), as set by BTSTRP / SEMDBD.
+C
+      DO 5 I = 1,32
+    5 TWO(I) = 0
+      TWO(1) = ISHFT(1,31)
+      DO 6 I = 2,32
+    6 TWO(I) = 2**(32-I)
+C
+C     FILE TABLE.  REC(1,*,*) IS THE HEADER RECORD.
+C
+      NLEN = 0
+      CALL ADDFL (101, 32768, 0, 0, 0, 0, 0, 3)
+      CALL ADDREC (1, 11, 0, 111)
+      CALL ADDREC (2, 22, 0, 222)
+      CALL ADDREC (3, 33, 0, 333)
+      CALL ADDFL (301, 0, 32768, 0, 0, 0, 0, 1)
+      CALL ADDREC (1, 44, 0, 444)
+      CALL ADDFL (150, 0, 0, 0, 0, 0, 0, 0)
+      CALL ADDFL (999, 1, 0, 0, 0, 0, 0, 0)
+C
+      WRITE (6,9000)
+C
+C     ---- PRELOC ----
+C
+      CALL PCASE (1, 101)
+      CALL PCASE (2, 555)
+      CALL PCASE (3, 150)
+      CALL PCASE (4, 999)
+C
+C     ---- LOCATE ----
+C
+      CALL LCASE (5, 101, 11, 1)
+      CALL LCASE (6, 101, 33, 1)
+      CALL LCASE (7, 101, 99, 1)
+      CALL LCASE (8, 101, 11, 17)
+      CALL LCASE (9, 555, 11, 1)
+      CALL LCASE (10, 301, 44, 17)
+      STOP
+C
+ 9000 FORMAT ('PRELOC / LOCATE DRIVER')
+      END
+C
+      SUBROUTINE ADDFL (F,T2,T3,T4,T5,T6,T7,N)
+      INTEGER F,T2,T3,T4,T5,T6,T7,N
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      NLEN = NLEN + 1
+      FNO(NLEN)  = F
+      TRLT(NLEN,1) = F
+      TRLT(NLEN,2) = T2
+      TRLT(NLEN,3) = T3
+      TRLT(NLEN,4) = T4
+      TRLT(NLEN,5) = T5
+      TRLT(NLEN,6) = T6
+      TRLT(NLEN,7) = T7
+      NREC(NLEN) = N
+      RETURN
+      END
+C
+      SUBROUTINE ADDREC (R,A,B,C)
+      INTEGER R,A,B,C
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      REC(NLEN,1,R+1) = A
+      REC(NLEN,2,R+1) = B
+      REC(NLEN,3,R+1) = C
+      RETURN
+      END
+C
+      SUBROUTINE PCASE (N,F)
+      INTEGER N,F
+      INTEGER BUF(2),TRL(7),ID(2),FLG,TWO(32),J
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      COMMON /TWO/ TWO
+      BUF(1) = -1
+      BUF(2) = -1
+      CALL PRELOC (*10,BUF,F)
+      WRITE (6,9000) N, F, 'NORMAL', BUF(1), BUF(2)
+      RETURN
+   10 WRITE (6,9000) N, F, 'ALT1  ', BUF(1), BUF(2)
+      RETURN
+ 9000 FORMAT ('PRELOC ', I2, ' FILE=', I5, ' ', A6, ' BUF=', 2I6)
+      END
+C
+      SUBROUTINE LCASE (N,F,I1,I2)
+      INTEGER N,F,I1,I2
+      INTEGER BUF(2),TRL(7),ID(2),FLG,TWO(32),J
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      COMMON /TWO/ TWO
+      ID(1) = I1
+      ID(2) = I2
+      FLG   = -1
+C     LOCATE ASSUMES PRELOC HAS ALREADY POSITIONED THE FILE.
+      CALL PRELOC (*20,BUF,F)
+      CALL LOCATE (*10,F,ID,FLG)
+      WRITE (6,9000) N, F, I1, I2, 'NORMAL', FLG
+      RETURN
+   10 WRITE (6,9000) N, F, I1, I2, 'ALT1  ', FLG
+      RETURN
+   20 WRITE (6,9000) N, F, I1, I2, 'NOPOS ', FLG
+      RETURN
+ 9000 FORMAT ('LOCATE ', I2, ' FILE=', I5, ' ID=', 2I4, ' ', A6,
+     1        ' FLG=', I6)
+      END
+C
+C     ---- GINO STUBS ----
+C
+      SUBROUTINE RDTRL (TRL)
+      INTEGER TRL(7)
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      INTEGER I
+      DO 10 I = 1,NLEN
+         IF (FNO(I) .EQ. TRL(1)) THEN
+            TRL(1) = TRLT(I,1)
+            TRL(2) = TRLT(I,2)
+            TRL(3) = TRLT(I,3)
+            TRL(4) = TRLT(I,4)
+            TRL(5) = TRLT(I,5)
+            TRL(6) = TRLT(I,6)
+            TRL(7) = TRLT(I,7)
+            RETURN
+         END IF
+   10 CONTINUE
+C     NOT IN THE FIAT: PURGED
+      TRL(1) = -TRL(1)
+      RETURN
+      END
+C
+      SUBROUTINE OPEN (*,F,BUF,NRW)
+      INTEGER F,BUF(1),NRW
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      INTEGER I
+      IF (F .EQ. 999) RETURN 1
+      DO 10 I = 1,NLEN
+         IF (FNO(I) .EQ. F) THEN
+            NPTR = 0
+            RETURN
+         END IF
+   10 CONTINUE
+      RETURN 1
+      END
+C
+      SUBROUTINE FWDREC (*,F)
+      INTEGER F
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      NPTR = NPTR + 1
+      RETURN
+      END
+C
+      SUBROUTINE READ (*,*,F,BUF,N,NRW,FLAG)
+      INTEGER F,BUF(3),N,NRW,FLAG
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      INTEGER I,J
+      DO 10 I = 1,NLEN
+         IF (FNO(I) .EQ. F) GO TO 20
+   10 CONTINUE
+      RETURN 2
+   20 IF (NPTR .GT. NREC(I)) RETURN 1
+      DO 30 J = 1,3
+         BUF(J) = REC(I,J,NPTR+1)
+   30 CONTINUE
+      NPTR = NPTR + 1
+      FLAG = 0
+      RETURN
+      END
+C
+      SUBROUTINE REWIND (F)
+      INTEGER F
+      INTEGER NFILE,NPTR,NLEN,NREC(8),REC(8,3,4),TRLT(8,7)
+      INTEGER FNO(8)
+      COMMON /DRV/ NFILE,NPTR,NLEN,NREC,REC,TRLT,FNO
+      NPTR = 0
+      RETURN
+      END
+C
+      SUBROUTINE SSWTCH (NBIT,N)
+      INTEGER NBIT,N
+      N = 0
+      RETURN
+      END
+C
+      SUBROUTINE MESAGE (NO,PARM,NAME)
+      INTEGER NO,PARM,NAME(2)
+      WRITE (6,9000) NO, PARM, NAME(1), NAME(2)
+      RETURN
+ 9000 FORMAT ('  MESAGE NO=', I5, ' PARM=', I6, ' NAME=', Z8.8, 1X, Z8.8)
+      END
+C
+      INTEGER FUNCTION ANDF (I,J)
+      INTEGER I,J
+      ANDF = IAND(I,J)
+      RETURN
+      END

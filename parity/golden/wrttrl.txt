@@ -1,0 +1,34 @@
+  MESAGE NO=  -40 PARM=   101 NAME=54545257 20204C52
+CASE 1 IN=  101 OUT=        101         10         20          1          5          0          0
+  FIAT=         -5 1128354629  538976288     655380      65541          0          0          0
+CASE 2 IN=  301 OUT=        301         10         20          1          5          0       1000
+  FIAT=          7  827474771  538976288     655380      65541       1000          0          0
+CASE 3 IN=  199 OUT=        101          3          4          2          1          0          0
+  FIAT=         -5 1128354629  538976288     196612     131073          0          0          0
+  MESAGE NO=  -40 PARM=   150 NAME=54545257 20204C52
+CASE 4 IN=  150 OUT=        150          1          2          3          4          5          6
+  FIAT=         -5  827146580  538976288      65538     196612     327686          0          0
+  MESAGE NO=  -11 PARM=   999 NAME=54545257 20204C52
+CASE 5 IN=  999 OUT=        999          1          2          3          4          5          6
+  MESAGE NO=  -40 PARM=   101 NAME=54545257 20204C52
+ *** DIAG 8, MESSAGE -- TRAILER FOR DATA BLOCK ESAC     =        10        20         1         5         0         0
+CASE 6 IN=  101 OUT=        101         10         20          1          5          0          0
+  FIAT=         -5 1128354629  538976288         10         20          1          0          0          5          0          0
+  MESAGE NO=  -40 PARM=   101 NAME=54545257 20204C52
+MIS-LABELLED MATRIX WARNING, DATA BLOCK ESAC    ,       10 BY      20, IS MIS-LABLED SQUARE OR SYMM.  (FORM=  1)
+     TURN DIAGS 1, 8 AND 15 ON FOR ERROR TRACEBACK
+ *** DIAG 8, MESSAGE -- TRAILER FOR DATA BLOCK ESAC     =        10        20         1         1         0     50000
+CASE 7 IN=  101 OUT=        101         10         20          1          1          0      50000
+  FIAT=         -5 1128354629  538976288         10         20          1          0          0          1          0      50000
+ *** DIAG 8, MESSAGE -- TRAILER FOR DATA BLOCK SCR1     =         7         8         6         9         0         0
+CASE 8 IN=  301 OUT=        301          7          8          6          9          0          0
+  FIAT=          7  827474771  538976288          7          8          6          0          0          9          0          0
+  MESAGE NO=  -40 PARM=   150 NAME=54545257 20204C52
+ *** DIAG 8, MESSAGE -- TRAILER FOR DATA BLOCK TAM1     =         1         2         3         5         01073742824
+CASE 9 IN=  150 OUT=        150          1          2          3          5          0 1073742824
+  FIAT=         -5  827146580  538976288          1          2          3          0          0          5          0 1073742824
+RDTRL 1 FILE=  101 TRL=           1           2           3           5           0  1073742824
+RDTRL 2 FILE=  301 TRL=           7           8           6           9           0           0
+RDTRL 3 FILE=  150 TRL=           1           2           3           5           0  1073742824
+RDTRL 4 FILE= -999 TRL=        -777        -777        -777        -777        -777        -777
+ISAV=       7       8       6       9       0       0
