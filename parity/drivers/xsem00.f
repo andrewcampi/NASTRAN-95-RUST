@@ -10,9 +10,12 @@ C     fatal MESAGE - so the driver runs one scenario per process and the
 C     golden is the concatenation of the scenario runs.
 C
 C     Every callee is a deterministic stand-in that prints a fixed-format
-C     trace line, except BTSTRP / KHRFN1 / MAPFNS which are the real
-C     vendor routines (they only compute machine constants and BCD byte
-C     packing, and they are what the pinned baseline links).
+C     trace line.  The three vendor support routines XSEM00 needs are
+C     reproduced at the bottom of this file, so the driver links against
+C     the vendor module alone and needs no other vendor object:
+C       ANDF   - bitwise AND            (mapfns.f:  IAND(I,J))
+C       KHRFN1 - BCD byte replacement   (khrfn1.f:  CHARACTER*4 equivalence)
+C       BTSTRP - machine constants      (btstrp.f:  MACH = 7 values)
 C
 C     NOTE ON /SEM/ WORD 1.  btstrp.f declares the block as
 C     COMMON /SEM / A, MASK2, MASK3, LNKNOS(15) and then assigns a LOCAL
@@ -24,14 +27,12 @@ C     untouched BTSTRP value, and scenarios 2..20 set MASK = 32767 (the
 C     value the 1995 build carried) so that the type-O / type-F split and
 C     the sequence-number extraction are actually exercised.
 C
-C     Build:
+C     Build (the ticket's canonical driver command - self-contained):
 C       gfortran -O0 -ffp-contract=off -fno-fast-math -std=legacy -fdec \
 C         -ffixed-line-length-none -o /tmp/xsem00_drv \
-C         parity/drivers/xsem00.f vendor/nastran95/mis/xsem00.f \
-C         vendor/nastran95/mds/btstrp.f vendor/nastran95/mds/mapfns.f \
-C         vendor/nastran95/mds/khrfn1.f vendor/nastran95/mis/cnstdd.f
+C         parity/drivers/xsem00.f vendor/nastran95/mis/xsem00.f
 C     Run:
-C       for i in 1 2 ... 20 ; do echo $i | /tmp/xsem00_drv ; done
+C       for i in 1 2 ... 22 ; do echo $i | /tmp/xsem00_drv ; done
 C
       IMPLICIT INTEGER (A-Z)
       CHARACTER*4   W4(4)
@@ -415,6 +416,95 @@ C
   900   FORMAT ('UNKNOWN SCENARIO ',I3)
         STOP
       END IF
+      RETURN
+      END
+C
+C     ------------------------------------------------------------------
+C     Self-contained replacements for the vendor support routines.
+C
+C     These three are the only non-intrinsic externals that XSEM00 and
+C     this driver need.  They are reproduced here (rather than linked from
+C     vendor/nastran95/mds) so that the driver builds with the ticket's
+C     canonical command, which names only the driver and the module.
+C     ------------------------------------------------------------------
+      INTEGER FUNCTION ANDF (I,J)
+C     Bitwise AND.  Identical to the ANDF entry of mds/mapfns.f.
+      IMPLICIT INTEGER (A-Z)
+      ANDF = IAND(I,J)
+      RETURN
+      END
+C
+      INTEGER FUNCTION KHRFN1 (WORD1,I,WORD2,J)
+C     Replace byte I of WORD1 with byte J of WORD2 (bytes counted from
+C     the left).  This is the "simplified version" of mds/khrfn1.f, which
+C     is the code path the pinned baseline compiles: a CHARACTER*4 view of
+C     each word, one character assignment, and the word read back.
+      IMPLICIT INTEGER (A-Z)
+      INTEGER      WORD1(1),WORD2(1),TEMP1,TEMP2
+      CHARACTER*4  TEMPC1,TEMPC2
+      EQUIVALENCE (TEMP1,TEMPC1), (TEMP2,TEMPC2)
+      TEMP1 = WORD1(1)
+      TEMP2 = WORD2(1)
+      II = IABS(I)
+      JJ = IABS(J)
+      TEMPC1(II:II) = TEMPC2(JJ:JJ)
+      KHRFN1 = TEMP1
+      RETURN
+      END
+C
+      SUBROUTINE BTSTRP
+C     Machine-dependent constants, exactly as mds/btstrp.f computes them
+C     for the machine it selects (MACH = 7, the SUN entry of MCONST).
+C
+C     Only the constants XSEM00 and this driver actually read are set:
+C       /MACHIN/ MACH, /SYSTEM/ SYSBUF, NOUT, LINKNO, NBPC, NBPW, NCPW,
+C       ISPERLNK, and /SEM/ MASK2, MASK3.
+C     The remaining btstrp.f outputs (IDATE, /LHPWX/, /TWO/, /CHMACH/,
+C     /XXREAD/, INTP, NLPP, IPREC, LPCH, LDICT) are not read by XSEM00 or
+C     by this driver, so they are omitted.
+C
+C     /SEM/ word 1 is deliberately NOT written: btstrp.f assigns a local
+C     variable named MASK instead of the common word, so the baseline
+C     leaves it at zero.  See the note at the top of this file.
+      IMPLICIT INTEGER (A-Z)
+      COMMON /MACHIN/ MACH
+      COMMON /SEM   / MASK, MASK2, MASK3, LINKNM(15)
+      COMMON /SYSTEM/ SYSBUF, XX(20), LINKNO, XXX(16), NBPC, NBPW, NCPW,
+     1                XXXX(53), ISPERLNK
+C
+C     MCONST(MACH) = 1028 -> SYSBUF.
+C
+      MACH   = 7
+      SYSBUF = 1028
+C
+C     MCONST(MACH+NMACH) = 506 -> INTP = 5, OUTTAP = 6 (NOUT).
+C
+      XX(1) = 6
+C
+C     MCONST(MACH+3*NMACH) = 832 -> NBPC = 8, NBPW = 32.
+C
+      NBPC = 8
+      NBPW = 32
+C
+C     NCPW = NBPW/NBPC.
+C
+      NCPW = NBPW/NBPC
+C
+C     MCONST(MACH+8*NMACH) = 1675 -> SPERLK (ISPERLNK).
+C
+      ISPERLNK = 1675
+C
+C     MASK2 = COMPLF(LSHIFT(2**NBPC-1, NBPW-4*NBPC))
+C     MASK3 = RSHIFT(COMPLF(0),1)
+C     with mapfns.f's COMPLF = NOT and RSHIFT = ISHFT(I,-J).
+C
+      MASK2 = NOT(ISHFT(2**NBPC-1, NBPW-4*NBPC))
+      MASK3 = ISHFT(NOT(0),-1)
+C
+C     LINKNO = LNKNOS(1), the first word of /SEM/ after MASK3, which
+C     btstrp.f never writes.
+C
+      LINKNO = LINKNM(1)
       RETURN
       END
 C
