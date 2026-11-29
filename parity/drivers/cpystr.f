@@ -1,0 +1,176 @@
+      PROGRAM CPYSTR_DRV
+C     Fixed-input driver for CPYSTR.
+C     GETSTR / PUTSTR / ENDGET / ENDPUT are stubbed and traced so the
+C     output is deterministic.
+      INTEGER      INBLK(15),OUTBLK(15),FLAG,COL
+      INTEGER      PRC(2),WORDS(4),RLCMPX(4)
+      INTEGER      NSTR,SPOS,STYPE(20),SREC(20),SPTR(20),SCNT(20)
+      INTEGER      EMPTY
+      COMMON /ZZZZZZ/ XNS(200)
+      COMMON /TYPE  / PRC,WORDS,RLCMPX
+      COMMON /STR   / NSTR,SPOS,STYPE,SREC,SPTR,SCNT,EMPTY
+      DOUBLE PRECISION XND(1)
+      INTEGER      IXNS(200)
+      EQUIVALENCE  (XNS(1),XND(1)),(XNS(1),IXNS(1))
+      INTEGER      I
+C
+      PRC(1)    = 1
+      PRC(2)    = 2
+      WORDS(1)  = 1
+      WORDS(2)  = 2
+      RLCMPX(1) = 1
+      RLCMPX(2) = 2
+C
+C     FILL THE BUFFER WITH A KNOWN PATTERN.
+C
+      DO 5 I = 1,200
+    5 IXNS(I) = 1000 + I
+C
+      WRITE (6,9000)
+C
+C     ---- CASE 1: FLAG=0, COL=0 (COLUMN COMES FROM INBLK(12)) ----
+C
+      CALL RESET
+      CALL SETUP (1, 1, 1, 3)
+      CALL SETUP (1, 1, 4, 2)
+      CALL SETUP (1, 2, 1, 4)
+      CALL SETUP (1, 2, 5, 1)
+      EMPTY = 0
+      CALL RUN (1, 0, 0, 7)
+C
+C     ---- CASE 2: FLAG=1 (GETSTR ALREADY DONE), COL=5 ----
+C
+      CALL RESET
+      CALL SETUP (1, 1, 1, 3)
+      CALL SETUP (1, 1, 4, 2)
+      EMPTY = 0
+      CALL RUN (2, 1, 5, 9)
+C
+C     ---- CASE 3: EMPTY RECORD ----
+C
+      NSTR  = 0
+      EMPTY = 1
+      CALL RUN (3, 0, 0, 0)
+C
+C     ---- CASE 4: DOUBLE PRECISION STRINGS ----
+C
+      CALL RESET
+      CALL SETUP (2, 1, 1, 2)
+      CALL SETUP (2, 1, 3, 2)
+      EMPTY = 0
+      CALL RUN (4, 0, 0, 0)
+C
+      WRITE (6,9010)
+      DO 6 I = 1,24
+    6 WRITE (6,9020) I, IXNS(I)
+      STOP
+C
+ 9000 FORMAT ('CPYSTR DRIVER')
+ 9010 FORMAT ('BUFFER')
+ 9020 FORMAT ('  XNS(', I2, ')=', I8)
+      END
+C
+      SUBROUTINE RESET
+      INTEGER NSTR,SPOS,STYPE(20),SREC(20),SPTR(20),SCNT(20)
+      INTEGER EMPTY
+      COMMON /STR   / NSTR,SPOS,STYPE,SREC,SPTR,SCNT,EMPTY
+      NSTR = 0
+      RETURN
+      END
+C
+      SUBROUTINE SETUP (T,R,P,N)
+      INTEGER T,R,P,N
+      INTEGER NSTR,SPOS,STYPE(20),SREC(20),SPTR(20),SCNT(20)
+      INTEGER EMPTY
+      COMMON /STR   / NSTR,SPOS,STYPE,SREC,SPTR,SCNT,EMPTY
+      NSTR = NSTR + 1
+      STYPE(NSTR) = T
+      SREC(NSTR)  = R
+      SPTR(NSTR)  = P
+      SCNT(NSTR)  = N
+      RETURN
+      END
+C
+      SUBROUTINE RUN (N,FLAG,COL,ICOL)
+      INTEGER N,FLAG,COL,ICOL
+      INTEGER INBLK(15),OUTBLK(15)
+      INTEGER PRC(2),WORDS(4),RLCMPX(4)
+      INTEGER NSTR,SPOS,STYPE(20),SREC(20),SPTR(20),SCNT(20)
+      INTEGER EMPTY
+      COMMON /ZZZZZZ/ XNS(200)
+      COMMON /TYPE  / PRC,WORDS,RLCMPX
+      COMMON /STR   / NSTR,SPOS,STYPE,SREC,SPTR,SCNT,EMPTY
+      INTEGER I
+      DO 5 I = 1,15
+         INBLK(I)  = 0
+         OUTBLK(I) = 0
+    5 CONTINUE
+      INBLK(1)  = 101
+      INBLK(12) = ICOL
+C     FLAG.NE.0 MEANS THE CALLER ALREADY RAN GETSTR.
+      IF (FLAG .NE. 0) THEN
+         INBLK(2) = 1
+         INBLK(3) = 1
+         INBLK(4) = 1
+         INBLK(5) = 1
+         INBLK(6) = 3
+      END IF
+      OUTBLK(1) = 201
+      OUTBLK(6) = 4
+      SPOS = 1
+      WRITE (6,9000) N, FLAG, COL
+      CALL CPYSTR (INBLK,OUTBLK,FLAG,COL)
+      WRITE (6,9010) OUTBLK(2), OUTBLK(3), OUTBLK(4), OUTBLK(8),
+     1               OUTBLK(12), OUTBLK(13)
+      RETURN
+ 9000 FORMAT ('CASE ', I2, ' FLAG=', I2, ' COL=', I2)
+ 9010 FORMAT ('  OUT TYPE=', I2, ' FORM=', I2, ' REC=', I3, ' DIR=',
+     1        I3, ' COL=', I3, ' NWDS=', I6)
+      END
+C
+C     ---- STRING STUBS ----
+C
+      SUBROUTINE GETSTR (*,INBLK)
+      INTEGER INBLK(15)
+      INTEGER NSTR,SPOS,STYPE(20),SREC(20),SPTR(20),SCNT(20)
+      INTEGER EMPTY
+      COMMON /STR   / NSTR,SPOS,STYPE,SREC,SPTR,SCNT,EMPTY
+      IF (EMPTY .NE. 0) RETURN 1
+      IF (SPOS .GT. NSTR) RETURN 1
+      INBLK(2) = STYPE(SPOS)
+      INBLK(3) = 1
+      INBLK(4) = SREC(SPOS)
+      INBLK(5) = SPTR(SPOS)
+      INBLK(6) = SCNT(SPOS)
+      INBLK(7) = 0
+      WRITE (6,9000) 'GETSTR', INBLK(2), INBLK(4), INBLK(5), INBLK(6)
+      SPOS = SPOS + 1
+      RETURN
+ 9000 FORMAT ('  ', A6, ' TYPE=', I2, ' REC=', I3, ' PTR=', I3,
+     1        ' CNT=', I3)
+      END
+C
+      SUBROUTINE PUTSTR (OUTBLK)
+      INTEGER OUTBLK(15)
+C     ALLOCATE THE STRING BUFFER AT THE START OF ZZZZZZ.
+      OUTBLK(5) = 1
+      WRITE (6,9000) 'PUTSTR', OUTBLK(2), OUTBLK(4), OUTBLK(5),
+     1               OUTBLK(6), OUTBLK(7), OUTBLK(12)
+      RETURN
+ 9000 FORMAT ('  ', A6, ' TYPE=', I2, ' REC=', I3, ' PTR=', I3,
+     1        ' MAX=', I3, ' CNT=', I3, ' COL=', I3)
+      END
+C
+      SUBROUTINE ENDGET (INBLK)
+      INTEGER INBLK(15)
+      WRITE (6,9000) 'ENDGET', INBLK(4), INBLK(5), INBLK(6)
+      RETURN
+ 9000 FORMAT ('  ', A6, ' REC=', I3, ' PTR=', I3, ' CNT=', I3)
+      END
+C
+      SUBROUTINE ENDPUT (OUTBLK)
+      INTEGER OUTBLK(15)
+      WRITE (6,9000) 'ENDPUT', OUTBLK(4), OUTBLK(7), OUTBLK(13)
+      RETURN
+ 9000 FORMAT ('  ', A6, ' REC=', I3, ' CNT=', I3, ' NWDS=', I6)
+      END
