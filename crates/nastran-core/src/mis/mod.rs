@@ -112,3 +112,4 @@ pub mod dsxfsz;
 pub mod dsmsg;
 pub mod xcsa;
 pub mod nastrn;
+pub mod xsem00;

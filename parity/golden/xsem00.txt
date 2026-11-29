@@ -1,0 +1,454 @@
+SCEN   1
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+GNFIST name=[GRID    ] fistnm= 101 modno=     7
+GNFIST name=[EDT     ] fistnm= 102 modno=     7
+GNFIST name=[OUT1    ] fistnm= 201 modno=     7
+GNFIST name=[SCRATCH1] fistnm= 301 modno=     7
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     1     2     7   101   102   103     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   2
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+GNFIST name=[GRID    ] fistnm= 101 modno=     7
+GNFIST name=[EDT     ] fistnm= 102 modno=     7
+GNFIST name=[OUT1    ] fistnm= 201 modno=     7
+GNFIST name=[SCRATCH1] fistnm= 301 modno=     7
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     1     2     7   101   102   103     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   3
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+GNFIST name=[GRID    ] fistnm= 101 modno=     7
+GNFIST name=[SCRATCH1] fistnm= 301 modno=     7
+GNFIST name=[SCRATCH2] fistnm= 302 modno=     7
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     9     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   4
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   5
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   6
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   7
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+GNFIST name=[GRID    ] fistnm= 101 modno=     7
+GNFIST name=[EDT     ] fistnm= 102 modno=    -7
+GNFIST name=[GRID    ] fistnm= 101 modno=     7
+GNFIST name=[EDT     ] fistnm= 102 modno=     7
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN   8
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+GNFIST name=[GRID    ] fistnm= 101 modno=     0
+MESAGE no=  -18 parm= 32763 name=[XCHK    ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           7      196609  1263027032   538976288       32763           1  1145655879
+FINAL rpos=  1 nrecs=  2
+SCEN   9
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+
+ SEM1XCHK                1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 940
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           7       65537  1263027032   538976288          -5           0           0
+FINAL rpos=  1 nrecs=  1
+SCEN  10
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+
+ SEM1XCHK               90
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 940
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           7    19660801  1263027032   538976288          -5           0           0
+FINAL rpos=  1 nrecs=  1
+SCEN  11
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP   NORMAL
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  12
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  13
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  14
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+CONMSG nw= 4 id= 111111 w=[****EQUIV   BEGN]
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+CONMSG nw= 4 id= 222222 w=[****EQUIV   END ]
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  15
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+CONMSG nw= 4 id= 111111 w=[****PURGE   BEGN]
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+CONMSG nw= 4 id= 222222 w=[****PURGE   END ]
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  16
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO      0
+CONMSG nw= 4 id= 111111 w=[****EXIT    BEGN]
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+CONMSG nw= 4 id= 222222 w=[****EXIT    END ]
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  17
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO      0
+MESAGE no=  -50 parm=     0 name=[XCHK    ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           7      196609  1263027032   538976288          -5           0           0
+FINAL rpos=  1 nrecs=  2
+SCEN  18
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 270
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  0 nrecs=  2
+SCEN  19
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 0
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 290
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  1 nrecs=  1
+SCEN  20
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+GNFIST name=[SCRATCH1] fistnm= 301 modno=     7
+GNFIST name=[SCRATCH2] fistnm= 302 modno=     7
+GNFIST name=[SCRATCH3] fistnm= 303 modno=     7
+GNFIST name=[SCRATCH4] fistnm= 304 modno=     7
+GNFIST name=[SCRATCH5] fistnm= 305 modno=     7
+GNFIST name=[SCRATCH6] fistnm= 306 modno=     7
+GNFIST name=[SCRATCH7] fistnm= 307 modno=     7
+GNFIST name=[SCRATCH8] fistnm= 308 modno=     7
+GNFIST name=[SCRATCH9] fistnm= 309 modno=     7
+GNFIST name=[SCRATC10] fistnm= 310 modno=     7
+GNFIST name=[SCRATC11] fistnm= 311 modno=     7
+GNFIST name=[SCRATC12] fistnm= 312 modno=     7
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  21
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   0 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
+SCEN  22
+BTSTRP mask=           0 mask2=        -256 mask3=  2147483647 mach=   7 nbpc=   8 nbpw=  32 ncpw=   4 sysbuf=  1028
+CONMSG nw= 2 id=      1 w=[SEM1BEGN        ]
+SEMINT   0
+CONMSG nw= 2 id=      1 w=[SEM1END         ]
+KORSZ   2000
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+CLOSE name=[POOL    ] op=  2
+TMTOGO    100
+SSWTCH bit=  2 val= 0
+DISP     XCHK
+OPEN name=[POOL    ] op=  2 alt= 0
+READ file=****** n= 200 ieor= 1 ret= 2
+READ file=****** n= 200 ieor= 1 ret= 1
+0*** SYSTEM FATAL MESSAGE 1006, LINK DRIVER LOGIC ERROR- CODE =, 280
+MESAGE no=  -37 parm=     0 name=[XSEM00  ]
+FINAL fist1=   0 fist2=   0 nmsg=  0 plotf=   1 isperlnk= 1 linkno=   0
+FINAL param=     0     0     0     0     0     0     0     0
+FINAL inoscr=           0           0           0           0           0           0           0           0
+FINAL rpos=  3 nrecs=  2
