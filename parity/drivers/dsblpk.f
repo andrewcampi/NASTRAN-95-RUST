@@ -37,9 +37,9 @@ C     ITRAIL = -1 with FCB(8,IFILEX) = 5 (the early-out path).
 C
 C     Build:
 C       gfortran -O0 -ffp-contract=off -fno-fast-math -std=legacy -fdec \
-C         -fallow-invalid-boz -ffixed-line-length-none -I vendor/nastran95/mds \
+C         -fallow-invalid-boz -ffixed-line-length-none -I build/nastran95/mds \
 C         -o /tmp/dsblpk_drv parity/drivers/dsblpk.f \
-C         vendor/nastran95/mds/dsblpk.f
+C         build/nastran95/mds/dsblpk.f
       INCLUDE 'DSIOF.COM'
       INCLUDE 'PAKBLK.COM'
       INCLUDE 'XNSTRN.COM'
