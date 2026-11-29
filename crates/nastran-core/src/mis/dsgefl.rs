@@ -329,7 +329,10 @@ mod tests {
 
     #[test]
     fn matches_golden() {
+        let got = driver_output();
+        // Leave the generated text where the parity diff can pick it up.
+        let _ = std::fs::write(std::env::temp_dir().join("dsgefl_rust.out"), &got);
         let golden = include_str!("../../../../parity/golden/dsgefl.txt");
-        assert_eq!(driver_output(), golden);
+        assert_eq!(got, golden);
     }
 }
